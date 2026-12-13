@@ -186,35 +186,314 @@ h2 { color: #88c0d0; font-size: 16px; margin-bottom: 12px; }
 </div>
 
 <div class="wallets">
-<h2>🌱 Fresh Wallets — 2026-12-08</h2>
+<h2>🌱 Fresh Wallets — 2026-12-13</h2>
 <p style="color:#ffb86c; font-size:12px; margin-bottom:12px;">
-  ⚠️ <b>GMGN's "fresh wallets" are not wallets.</b> All 8 addresses published today are SPL
-  TOKEN ACCOUNTS (ATAs): 2 still live with the Token program as owner program and
-  0.00151384 SOL of token-account rent, 6 already closed (their closing tx refunds exactly
+  ⚠️ <b>GMGN's "fresh wallets" are not wallets.</b> All 18 addresses published today are SPL
+  TOKEN ACCOUNTS (ATAs): 5 still live with the Token program as owner program and
+  0.00151384 SOL of token-account rent, 13 already closed (their closing tx refunds exactly
   0.00151384 SOL). 0 of them are system accounts. The real wallets are the token accounts'
-  <code>owner</code> field — 6 of them, shown below.
+  <code>owner</code> field — 11 of them, shown below.
 </p>
 <p style="color:#88c0d0; font-size:12px; margin-bottom:12px;">
-  117 new tokens scanned (history-filtered) &rarr; 8 GMGN "qualified" addresses &rarr;
-  <b>6 real wallets</b>. GMGN claimed +167.72 SOL across them.
+  117 new tokens scanned (history-filtered) &rarr; 18 GMGN "qualified" addresses &rarr;
+  <b>11 real wallets</b>. GMGN claimed +32.25 SOL across them.
 </p>
 <p style="color:#ff8080; font-size:12px; margin-bottom:12px;">
   ⚠️ <b>Most of the cash change is funding, not profit.</b> Reconciled cash change
-  = +1.289 SOL (measured on 6/6 wallets;
-  0 NOT MEASURABLE — signature history truncated; 6/6 reconciled
-  exactly), but 19.912 SOL of that
+  = +9.057 SOL (measured on 7/11 wallets; 4 NOT MEASURABLE - signature history truncated;
+  7/11 reconciled
+  exactly), but 32.001 SOL of that
   is SOL received in transactions with no token trade (inbound capital), across
-  271 funding txs. Net trade flow = -6.043 SOL and
-  12.580 SOL left as PASSIVE outflows (transfers/settlements out and reverted-tx
-  fees) with no token trade. Identity: funding + net trades − passive out = cash change.
+  1014 funding txs. Net trade flow = -22.529 SOL and
+  0.414 SOL left as PASSIVE outflows (transfers/settlements out and reverted-tx
+  fees) with no token trade. Identity: funding + net trades − passive out = cash change. 4 wallets (3q1A8AKfjX.., DuRyQKBF42.., Uo6pSgkwLN.., DQsZfnLpNX..) are excluded from the identity below (truncated signature history: their own window shows funding +2.806, net trades -2.411, passive out 0.004 = +0.391 SOL, but their lifetime cash change is unknown).
 </p>
 <p style="color:#ff8080; font-size:12px; margin-bottom:12px;">
-  📉 <b>Nothing left to copy.</b> Remaining token positions across all 6 wallets are worth
-  <b>$7.88</b> at live prices; 3 of 3 positions carry any value at all, the largest being $2.96 (PsyopAnime) - 0.002% of its own pool, so it is dust, not a position you could sell into.
+  📉 <b>Nothing left to copy.</b> Remaining token positions across all 11 wallets are worth
+  <b>$327.50</b> at live prices; 60 of 146 positions carry any value at all, the largest being $64.42 (USDC) - 0.003% of its own pool, so it is dust, not a position you could sell into. 92 of the 146 positions sit in pools with under $100 of liquidity - no pool, no exit.
 </p>
 <div class="wallet">
   <div class="wallet-header">
-    <div class="wallet-address">EVPybHjwdGsSGfYeu6DYk84AFY39pzwAZgF9JpjAycrP<span class="wallet-badge">0.2050 SOL</span></div>
+    <div class="wallet-address">BbnAbscVLXmGEe8nAbWTLQgWC5W1pjxS7w9PZaoLjkAp<span class="wallet-badge">6.6360 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/BbnAbscVLXmGEe8nAbWTLQgWC5W1pjxS7w9PZaoLjkAp" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/BbnAbscVLXmGEe8nAbWTLQgWC5W1pjxS7w9PZaoLjkAp" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+6.7203 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+11.9149 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">461 txs, in 9.987 / out 15.064 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.1171 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0432 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+7.691 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">956</span>
+    <span class="label">&bull; window:</span> <span class="value">111.0 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff 0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$224.08 (42/68 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>36gMKuQPCTJHNDfUd6god3pb6T8nyp5n4S2dRhu1N7dE</code> (mint 6mS2Dxtxdt.., live)<br><code>39wt4RuWTGY7dNg2BLrZDSm1moBUoi5EQUz8E2ZVafgU</code> (mint 2GGnmKqPqM.., live)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">USDC: $64.42 (liq $1,928,266)<br>ZKOIN: $12.02 (liq $18,659)<br>SHARKI: $9.57 (liq $12,222)<br>CHUNGUS: $8.20 (liq $15,171)<br>RIGBY: $6.52 (liq $16,396)<br>CursedBob: $6.35 (liq $9,968)<br>QOGE: $4.80 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>HARRIS: $4.76 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">3AmHeekfKXH9kkhD8CquUQm1KPNS2A9SEc5CYB4nyzL8<span class="wallet-badge">0.2481 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/3AmHeekfKXH9kkhD8CquUQm1KPNS2A9SEc5CYB4nyzL8" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/3AmHeekfKXH9kkhD8CquUQm1KPNS2A9SEc5CYB4nyzL8" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+0.7431 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+1.0070 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">27 txs, in 0.074 / out 0.207 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.1303 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0520 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.983 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">122</span>
+    <span class="label">&bull; window:</span> <span class="value">20.8 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff 0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$19.70 (1/1 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>Fzp5Z6LJJqikypWoNABNDqEZKUnH6ArvGvZpkPCkcEjY</code> (mint 8Hq8EWhtcK.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">USDC: $19.70 (liq $1,928,266)</div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">3q1A8&#65;KfjXuotfo96BA3YQrgSDQQjPzxSNzGKDMHzSM5<span class="wallet-badge">3.0861 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/3q1A8&#65;KfjXuotfo96BA3YQrgSDQQjPzxSNzGKDMHzSM5" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/3q1A8&#65;KfjXuotfo96BA3YQrgSDQQjPzxSNzGKDMHzSM5" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value negative">NOT MEASURABLE</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.7028 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">2160 txs, in 29.792 / out 29.902 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0012 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.1308 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+5.816 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">2,500</span>
+    <span class="label">&bull; window:</span> <span class="value">64.1 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">MISMATCH None</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$8.19 (1/5 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>21UY4hsQcjhJ6DabRtHkSoZaCzaHAu7ZXctHbPd8KmYZ</code> (mint H3Rh66Dfnu.., closed)<br><code>CbxNkxrJa4zct9zmupdNsfdrZ827R1rB2yAjUtPmF9x5</code> (mint G7UWByhU2T.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">PQC: $4.60 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>FALCON9: $1.90 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>babyshrek: $1.69 (liq $8,108)<br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>WILDFIRE: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">7BZycHpGYBEY41GCsGooMPsz5CdmVwauV8B8fJxVwcAv<span class="wallet-badge">0.0026 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/7BZycHpGYBEY41GCsGooMPsz5CdmVwauV8B8fJxVwcAv" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/7BZycHpGYBEY41GCsGooMPsz5CdmVwauV8B8fJxVwcAv" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+0.5070 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+11.1302 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">539 txs, in 20.241 / out 30.724 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.1399 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0166 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+3.623 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">963</span>
+    <span class="label">&bull; window:</span> <span class="value">148.8 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff 0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$55.83 (5/6 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>FoSmQ4NJCn4GS2TRh95VUbgfu9AkjeJQiGKVaEmRB2Fx</code> (mint Fm7akP4m7A.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">SC: $49.81 (liq $17,966)<br>bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $5.93 (liq $6,872)<br>USDC: $0.09 (liq $1,928,266)<br>FRONTIER: $0.01 (liq $60,149)<br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>OPENAI: $0.00 (liq $379,202)</div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">H6Rx61uqPFf75AfsCxQLdw86AaSMebcnjoVCoXbvJdHw<span class="wallet-badge">0.3893 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/H6Rx61uqPFf75AfsCxQLdw86AaSMebcnjoVCoXbvJdHw" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/H6Rx61uqPFf75AfsCxQLdw86AaSMebcnjoVCoXbvJdHw" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+0.3893 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.7155 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">981 txs, in 3.363 / out 3.689 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0001 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0176 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.660 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">1,229</span>
+    <span class="label">&bull; window:</span> <span class="value">108.5 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff -0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$0.00 (0/0 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>DtcFe2X4CxQec6dYy9FgE3xDLm9zGqAvoYsBGjdAEN5s</code> (mint 38xFuPC47x.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;"></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">DQsZfnLpNXxDhLpbEfSYvVpPQqDy7k95G3DU22SDaYz4<span class="wallet-badge">1.9448 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/DQsZfnLpNXxDhLpbEfSYvVpPQqDy7k95G3DU22SDaYz4" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/DQsZfnLpNXxDhLpbEfSYvVpPQqDy7k95G3DU22SDaYz4" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value negative">NOT MEASURABLE</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.7036 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">2136 txs, in 28.989 / out 29.338 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0008 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.1291 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+4.784 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">2,500</span>
+    <span class="label">&bull; window:</span> <span class="value">68.1 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">MISMATCH None</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$3.18 (1/4 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>3FNyiMRPuY4TS7PwzxKZTyb5EzeLzkuBEqtuA3XBjbdf</code> (mint 2G5hwrfzz1.., closed)<br><code>HrMKfRMBs7f91WaRFn3NUh3SiYeXFyKRFZbagMXQfVu9</code> (mint 2ajpcxPXqY.., closed)<br><code>F4XRTqjkfVJwkZErExuXhjwRjpbP3j3WKMKGfTPuUJZw</code> (mint 2GGnmKqPqM.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">ZK256: $1.67 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>CATE: $1.52 (liq $1,224,797)<br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">6ej2Y6Weqsj5n&#65;Kd5WqX214Fnxphh8Wn22erZSFL1ZTT<span class="wallet-badge">0.3017 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/6ej2Y6Weqsj5n&#65;Kd5WqX214Fnxphh8Wn22erZSFL1ZTT" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/6ej2Y6Weqsj5n&#65;Kd5WqX214Fnxphh8Wn22erZSFL1ZTT" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+0.3016 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.6751 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">1147 txs, in 3.856 / out 4.223 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0061 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0378 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.677 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">1,680</span>
+    <span class="label">&bull; window:</span> <span class="value">108.0 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff 0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$0.00 (0/53 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>3TDZud7SN1FQXM5rethEFCoEZSCfAuruxeSHdyY1F21k</code> (mint H63fDbDYDn.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">EqhGQLt3DUK7Bj6VLhCK4BhXN7u4DnSgVUp6CaNLbNQB<span class="wallet-badge">0.2927 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/EqhGQLt3DUK7Bj6VLhCK4BhXN7u4DnSgVUp6CaNLbNQB" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/EqhGQLt3DUK7Bj6VLhCK4BhXN7u4DnSgVUp6CaNLbNQB" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value positive">+0.2775 SOL</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.7844 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">192 txs, in 6.178 / out 6.684 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0000 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0192 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.963 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">193</span>
+    <span class="label">&bull; window:</span> <span class="value">12.5 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">OK (diff -0.0 SOL)</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$0.00 (0/0 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>2q857UDdViKXi3KDAesLiDePkwVD9vKCR39ABFxoJF8S</code> (mint Da6BZFeGQf.., live)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;"></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">Uo6pSgkwLNX6rJKt5XomtmZtSNDhLe1XSfCFwmAWBqr<span class="wallet-badge">1.4935 SOL</span></div>
+    <div class="wallet-links">
+      <a href="https://gmgn.ai/sol/address/Uo6pSgkwLNX6rJKt5XomtmZtSNDhLe1XSfCFwmAWBqr" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/Uo6pSgkwLNX6rJKt5XomtmZtSNDhLe1XSfCFwmAWBqr" target="_blank">Solscan</a>
+    </div>
+  </div>
+  <div class="wallet-details">
+    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
+    <span class="value negative">NOT MEASURABLE</span>
+    <span class="label">&bull; of which FUNDING (no token trade):</span>
+    <span class="value">+0.6912 SOL</span>
+    <span class="label">&bull; trades:</span>
+    <span class="value">2157 txs, in 28.342 / out 28.804 SOL</span>
+    <span class="label">&bull; passive out (no trade, no funding):</span>
+    <span class="value">0.0008 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.1302 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.652 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">2,500</span>
+    <span class="label">&bull; window:</span> <span class="value">64.1 h</span>
+    <span class="label">&bull; reconciliation:</span>
+    <span class="value">MISMATCH None</span>
+    <span class="label">&bull; still in tokens at a live price:</span>
+    <span class="value">$2.54 (1/3 realisable)</span><br>
+    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>8XSXkxBNG6Ss53cDG2ELd31svdG2JqBkEUFbGRNyYU1N</code> (mint 2G5hwrfzz1.., closed)</div>
+    <span class="label" style="font-size:11px;">Positions:</span>
+    <div style="font-size:11px;color:#a3a3a3;">CONCENTRIC: $1.47 (liq $25,949)<br>Dog.exe: $1.07 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
+  </div>
+</div>
+<div class="wallet">
+  <div class="wallet-header">
+    <div class="wallet-address">EVPybHjwdGsSGfYeu6DYk84AFY39pzwAZgF9JpjAycrP<span class="wallet-badge">0.0171 SOL</span></div>
     <div class="wallet-links">
       <a href="https://gmgn.ai/sol/address/EVPybHjwdGsSGfYeu6DYk84AFY39pzwAZgF9JpjAycrP" target="_blank">GMGN</a>
       <a href="https://solscan.io/account/EVPybHjwdGsSGfYeu6DYk84AFY39pzwAZgF9JpjAycrP" target="_blank">Solscan</a>
@@ -222,180 +501,56 @@ h2 { color: #88c0d0; font-size: 16px; margin-bottom: 12px; }
   </div>
   <div class="wallet-details">
     <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.5586 SOL</span>
+    <span class="value positive">+0.1183 SOL</span>
     <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+3.0132 SOL</span>
+    <span class="value">+5.7736 SOL</span>
     <span class="label">&bull; trades:</span>
-    <span class="value">179 txs, in 2.261 / out 4.702 SOL</span>
+    <span class="value">552 txs, in 7.912 / out 13.547 SOL</span>
     <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">0.0138 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0138 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+6.924 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">338</span>
-    <span class="label">&bull; window:</span> <span class="value">48.2 h</span>
+    <span class="value">0.0207 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.0333 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+2.293 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">988</span>
+    <span class="label">&bull; window:</span> <span class="value">169.4 h</span>
     <span class="label">&bull; reconciliation:</span>
     <span class="value">OK (diff 0.0 SOL)</span>
     <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$2.96 (1/1 realisable)</span><br>
+    <span class="value">$7.22 (0/2 realisable)</span><br>
     <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>HxE135sgSXzT3y5WdxGRR5GhPFhNaQbasjrW3eHALxs6</code> (mint 3KvucwvG6R.., closed)<br><code>CUCJazxVwnaXqQd4HF7PWawrBFNcEoBtjDJm42eVwtfA</code> (mint 6qS3XajSgk.., closed)</div>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>GAHg5GDP7pNdgj7GPSsLc9BcRDL1EhRJ7UyS5c2uFWpQ</code> (mint 88NMZpKabR.., live)<br><code>DEiDT97FTx35KSd5VQY6FnXgYBu7zB7mdWgwQ1uFVRUn</code> (mint 8Hq8EWhtcK.., live)</div>
     <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;">PsyopAnime: $2.96 (liq $133,134)</div>
+    <div style="font-size:11px;color:#a3a3a3;">ZKOIN: $7.22 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span><br>Meatball: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
   </div>
 </div>
 <div class="wallet">
   <div class="wallet-header">
-    <div class="wallet-address">2UjdEWrNzNeWkLMwVgsevoAwDP8CmKVQJHWsmerEfJkL<span class="wallet-badge">0.3610 SOL</span></div>
+    <div class="wallet-address">DuRyQKBF425Yq7bbUTKKKWzee7CWX1PkzwmvpqWN9moS<span class="wallet-badge">1.5376 SOL</span></div>
     <div class="wallet-links">
-      <a href="https://gmgn.ai/sol/address/2UjdEWrNzNeWkLMwVgsevoAwDP8CmKVQJHWsmerEfJkL" target="_blank">GMGN</a>
-      <a href="https://solscan.io/account/2UjdEWrNzNeWkLMwVgsevoAwDP8CmKVQJHWsmerEfJkL" target="_blank">Solscan</a>
+      <a href="https://gmgn.ai/sol/address/DuRyQKBF425Yq7bbUTKKKWzee7CWX1PkzwmvpqWN9moS" target="_blank">GMGN</a>
+      <a href="https://solscan.io/account/DuRyQKBF425Yq7bbUTKKKWzee7CWX1PkzwmvpqWN9moS" target="_blank">Solscan</a>
     </div>
   </div>
   <div class="wallet-details">
     <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.3610 SOL</span>
+    <span class="value negative">NOT MEASURABLE</span>
     <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+1.6039 SOL</span>
+    <span class="value">+0.7088 SOL</span>
     <span class="label">&bull; trades:</span>
-    <span class="value">391 txs, in 6.246 / out 6.854 SOL</span>
+    <span class="value">2123 txs, in 27.487 / out 28.976 SOL</span>
     <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">0.6355 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0075 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+5.587 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">458</span>
-    <span class="label">&bull; window:</span> <span class="value">126.3 h</span>
+    <span class="value">0.0015 SOL</span>
+    <span class="label">&bull; fees:</span> <span class="value">0.1291 SOL</span>
+    <span class="label">&bull; GMGN claim:</span> <span class="value">+4.106 SOL</span>
+    <span class="label">&bull; signatures:</span> <span class="value">2,500</span>
+    <span class="label">&bull; window:</span> <span class="value">67.9 h</span>
     <span class="label">&bull; reconciliation:</span>
-    <span class="value">OK (diff 0.0 SOL)</span>
+    <span class="value">MISMATCH None</span>
     <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$4.92 (2/2 realisable)</span><br>
+    <span class="value">$6.76 (3/4 realisable)</span><br>
     <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>HG9ZzCEMCzVNXHTKoumN5C9kYmiWktc1F4bF6K71R9ep</code> (mint 3u15dYitZ5.., closed)</div>
+    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>Ge3w63quPJTxq5KYzxuMd816aSJPD6vQ54FooZxY1bET</code> (mint Fqg7tPqdQi.., closed)<br><code>xbZFZkgGKW9PBQZovsAmmRM8oH7Q3eFH4Gp1wLBM7rv</code> (mint 2ajpcxPXqY.., closed)<br><code>3XM2gP27xGMRNvxj3jD1W28rFtupKMN2r2wkxAQt7zKk</code> (mint J1QB13UF6Z.., closed)</div>
     <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;">USDC: $2.80 (liq $1,692,179)<br>SANTAHAT: $2.13 (liq $32,871)</div>
-  </div>
-</div>
-<div class="wallet">
-  <div class="wallet-header">
-    <div class="wallet-address">J4BmyMP7xTvSZVgGTyYS8kNCumE7yvN1dxRYkCpYkB4U<span class="wallet-badge">0.1769 SOL</span></div>
-    <div class="wallet-links">
-      <a href="https://gmgn.ai/sol/address/J4BmyMP7xTvSZVgGTyYS8kNCumE7yvN1dxRYkCpYkB4U" target="_blank">GMGN</a>
-      <a href="https://solscan.io/account/J4BmyMP7xTvSZVgGTyYS8kNCumE7yvN1dxRYkCpYkB4U" target="_blank">Solscan</a>
-    </div>
-  </div>
-  <div class="wallet-details">
-    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.1769 SOL</span>
-    <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+0.1744 SOL</span>
-    <span class="label">&bull; trades:</span>
-    <span class="value">34 txs, in 0.434 / out 0.432 SOL</span>
-    <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">0.0000 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0019 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+2.976 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">39</span>
-    <span class="label">&bull; window:</span> <span class="value">0.5 h</span>
-    <span class="label">&bull; reconciliation:</span>
-    <span class="value">OK (diff -0.0 SOL)</span>
-    <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$0.00 (0/0 realisable)</span><br>
-    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>FsC1DgHjN5jxSy2FuSA9YBCrwUUsyT52Et6QBFuaqoT6</code> (mint 3KvucwvG6R.., closed)</div>
-    <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;"></div>
-  </div>
-</div>
-<div class="wallet">
-  <div class="wallet-header">
-    <div class="wallet-address">79EdAzoPvw4h7JULaEt2PzwFWcJxQvjVBWxckfqGSPSV<span class="wallet-badge">0.1050 SOL</span></div>
-    <div class="wallet-links">
-      <a href="https://gmgn.ai/sol/address/79EdAzoPvw4h7JULaEt2PzwFWcJxQvjVBWxckfqGSPSV" target="_blank">GMGN</a>
-      <a href="https://solscan.io/account/79EdAzoPvw4h7JULaEt2PzwFWcJxQvjVBWxckfqGSPSV" target="_blank">Solscan</a>
-    </div>
-  </div>
-  <div class="wallet-details">
-    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.1050 SOL</span>
-    <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+0.4279 SOL</span>
-    <span class="label">&bull; trades:</span>
-    <span class="value">158 txs, in 2.053 / out 2.376 SOL</span>
-    <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">0.0000 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0028 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+1.973 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">170</span>
-    <span class="label">&bull; window:</span> <span class="value">37.4 h</span>
-    <span class="label">&bull; reconciliation:</span>
-    <span class="value">OK (diff 0.0 SOL)</span>
-    <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$0.00 (0/0 realisable)</span><br>
-    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>66cjxodFaypeeoPJw6aMQypsSDYfr5DXYrz4dZNvQTtu</code> (mint F3xqhquAvw.., live)<br><code>4ft7CXrxKPiczn4fAyUNsCRxhkRVxYdrqo1G4YMuAb6i</code> (mint 14fyamHiTs.., closed)</div>
-    <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;"></div>
-  </div>
-</div>
-<div class="wallet">
-  <div class="wallet-header">
-    <div class="wallet-address">9nvnrQvBatuSuZZy8bxeLkV1JkFauZ8tfRRq6PdNrz2r<span class="wallet-badge">0.0857 SOL</span></div>
-    <div class="wallet-links">
-      <a href="https://gmgn.ai/sol/address/9nvnrQvBatuSuZZy8bxeLkV1JkFauZ8tfRRq6PdNrz2r" target="_blank">GMGN</a>
-      <a href="https://solscan.io/account/9nvnrQvBatuSuZZy8bxeLkV1JkFauZ8tfRRq6PdNrz2r" target="_blank">Solscan</a>
-    </div>
-  </div>
-  <div class="wallet-details">
-    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.0862 SOL</span>
-    <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+0.5169 SOL</span>
-    <span class="label">&bull; trades:</span>
-    <span class="value">393 txs, in 3.266 / out 3.697 SOL</span>
-    <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">0.0001 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0518 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+0.866 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">501</span>
-    <span class="label">&bull; window:</span> <span class="value">19.7 h</span>
-    <span class="label">&bull; reconciliation:</span>
-    <span class="value">OK (diff 0.0 SOL)</span>
-    <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$0.00 (0/0 realisable)</span><br>
-    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>4kLWYQBY5G3xg3Z9XUqVSgDApHzr95KrLAREFRkAgnRj</code> (mint JCqu3iEgJm.., closed)</div>
-    <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;"></div>
-  </div>
-</div>
-<div class="wallet">
-  <div class="wallet-header">
-    <div class="wallet-address">BfZNrHN1muCDXaCrxQryuWHmbnQzqiUmpg14Jem5viW6<span class="wallet-badge">0.0009 SOL</span></div>
-    <div class="wallet-links">
-      <a href="https://gmgn.ai/sol/address/BfZNrHN1muCDXaCrxQryuWHmbnQzqiUmpg14Jem5viW6" target="_blank">GMGN</a>
-      <a href="https://solscan.io/account/BfZNrHN1muCDXaCrxQryuWHmbnQzqiUmpg14Jem5viW6" target="_blank">Solscan</a>
-    </div>
-  </div>
-  <div class="wallet-details">
-    <span class="label">Cash change (balance-reconciled, native + WSOL):</span>
-    <span class="value positive">+0.0009 SOL</span>
-    <span class="label">&bull; of which FUNDING (no token trade):</span>
-    <span class="value">+14.1752 SOL</span>
-    <span class="label">&bull; trades:</span>
-    <span class="value">82 txs, in 0.000 / out 2.244 SOL</span>
-    <span class="label">&bull; passive out (no trade, no funding):</span>
-    <span class="value">11.9304 SOL</span>
-    <span class="label">&bull; fees:</span> <span class="value">0.0066 SOL</span>
-    <span class="label">&bull; GMGN claim:</span> <span class="value">+149.397 SOL</span>
-    <span class="label">&bull; signatures:</span> <span class="value">113</span>
-    <span class="label">&bull; window:</span> <span class="value">19.9 h</span>
-    <span class="label">&bull; reconciliation:</span>
-    <span class="value">OK (diff 0.0 SOL)</span>
-    <span class="label">&bull; still in tokens at a live price:</span>
-    <span class="value">$0.00 (0/0 realisable)</span><br>
-    <span class="label">GMGN addresses that are really this wallet's token accounts:</span>
-    <div style="font-size:11px;color:#a3a3a3;word-break:break-all;"><code>AL6RRS9ZQ9f8PUL3WNBkry1Quc99GdLg2qYnUyn5PGvy</code> (mint 3fvgG9Bjd8.., live)</div>
-    <span class="label" style="font-size:11px;">Positions:</span>
-    <div style="font-size:11px;color:#a3a3a3;"></div>
+    <div style="font-size:11px;color:#a3a3a3;">Adapt: $3.60 (liq $10,517)<br>PODCAT: $1.61 (liq $17,338)<br>DLD: $1.55 (liq $12,107)<br>?: $0.00 (liq $0) <span style='color:#ff8080'>NOT REALISABLE</span></div>
   </div>
 </div>
 </div>
